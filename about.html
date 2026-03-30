@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Gourmet Paradise</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <script src="./scripts/theme.js"></script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-orange-600 dark:text-orange-500">Gourmet Paradise</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Home</a>
+                <a href="menu.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Menu</a>
+                <a href="about.html" class="text-orange-600 dark:text-orange-500 font-bold underline underline-offset-8 decoration-2">About</a>
+                <a href="contact.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Contact</a>
+                <a href="auth.html" class="bg-orange-600 text-white px-5 py-2 rounded-full hover:bg-orange-700 transition-colors">Login</a>
+                <button onclick="toggleTheme()" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:ring-2 hover:ring-orange-500 transition-all">
+                    <svg class="w-5 h-5 dark:hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z"></path></svg>
+                    <svg class="w-5 h-5 hidden dark:block" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                </button>
+            </div>
+            <button class="md:hidden text-gray-600 dark:text-gray-300">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Content -->
+    <main class="pt-32 pb-20">
+        <section class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-20">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1550966842-28c46083652b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Restaurant Interior" class="rounded-3xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Our Story</h2>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 text-lg leading-relaxed">Founded in 1995, Gourmet Paradise began as a small family-owned bistro with a simple mission: to serve honest, delicious food that brings people together. Over the decades, we've evolved into a premier dining destination, but our core values remain the same.</p>
+                    <p class="text-gray-600 dark:text-gray-400 mb-6 text-lg leading-relaxed">We believe that great dining is more than just a meal; it's an experience. That's why we source our ingredients from local farmers, employ master chefs who are passionate about their craft, and provide an atmosphere that is both elegant and welcoming.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="p-8 bg-orange-50 dark:bg-gray-800 rounded-3xl">
+                    <div class="w-16 h-16 bg-orange-600 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">1</div>
+                    <h3 class="text-xl font-bold mb-4">Fresh Ingredients</h3>
+                    <p class="text-gray-600 dark:text-gray-400">We pick only the freshest, locally sourced produce every single morning.</p>
+                </div>
+                <div class="p-8 bg-orange-50 dark:bg-gray-800 rounded-3xl">
+                    <div class="w-16 h-16 bg-orange-600 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">2</div>
+                    <h3 class="text-xl font-bold mb-4">Master Chefs</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Our culinary team brings years of international experience and creativity.</p>
+                </div>
+                <div class="p-8 bg-orange-50 dark:bg-gray-800 rounded-3xl">
+                    <div class="w-16 h-16 bg-orange-600 text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold">3</div>
+                    <h3 class="text-xl font-bold mb-4">Authentic Taste</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Every recipe is a balance of traditional techniques and modern flair.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-900 pt-16 pb-8 border-t border-gray-100 dark:border-gray-800">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div>
+                <h4 class="text-2xl font-bold text-orange-600 mb-6">Gourmet Paradise</h4>
+                <p class="text-gray-600 dark:text-gray-400">Bringing the finest dining experience since 1995.</p>
+            </div>
+            <div>
+                <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                <ul class="space-y-4 text-gray-600 dark:text-gray-400">
+                    <li><a href="index.html" class="hover:text-orange-500 transition-colors">Home</a></li>
+                    <li><a href="menu.html" class="hover:text-orange-500 transition-colors">Menu</a></li>
+                    <li><a href="about.html" class="hover:text-orange-500 transition-colors">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-orange-500 transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-lg font-bold mb-6">Follow Us</h5>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 flex items-center justify-center rounded-full hover:bg-orange-600 hover:text-white transition-all">FB</a>
+                    <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 flex items-center justify-center rounded-full hover:bg-orange-600 hover:text-white transition-all">IG</a>
+                    <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 flex items-center justify-center rounded-full hover:bg-orange-600 hover:text-white transition-all">TW</a>
+                </div>
+            </div>
+            <div>
+                <h5 class="text-lg font-bold mb-6">Newsletter</h5>
+                <div class="flex">
+                    <input type="email" placeholder="Your email" class="bg-gray-100 dark:bg-gray-800 border-none rounded-l-lg px-4 py-2 w-full outline-none">
+                    <button class="bg-orange-600 text-white px-4 py-2 rounded-r-lg hover:bg-orange-700">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 pt-8 border-t border-gray-100 dark:border-gray-800 text-center text-gray-500 text-sm">
+            &copy; 2026 Gourmet Paradise Restaurant. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

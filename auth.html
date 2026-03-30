@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register | Gourmet Paradise</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <script src="./scripts/theme.js"></script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-orange-600 dark:text-orange-500">Gourmet Paradise</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Home</a>
+                <a href="menu.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Menu</a>
+                <button onclick="toggleTheme()" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:ring-2 hover:ring-orange-500 transition-all">
+                    <svg class="w-5 h-5 dark:hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z"></path></svg>
+                    <svg class="w-5 h-5 hidden dark:block" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center pt-24 pb-12 px-6">
+        <div class="bg-white dark:bg-gray-800 w-full max-w-4xl rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <!-- Left Side - Image/Info -->
+            <div class="md:w-1/2 bg-orange-600 p-12 text-white flex flex-col justify-center">
+                <h2 class="text-3xl font-bold mb-6">Welcome Back!</h2>
+                <p class="text-orange-100 mb-8 text-lg">Join our gourmet community to enjoy exclusive offers, faster checkout, and personalized recommendations.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center text-sm">✓</span>
+                        10% off your first order
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center text-sm">✓</span>
+                        Early access to new dishes
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center text-sm">✓</span>
+                        Manage your reservations easily
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Side - Forms -->
+            <div class="md:w-1/2 p-12">
+                <!-- Simple Tab Switch -->
+                <div class="flex border-b border-gray-100 dark:border-gray-700 mb-8">
+                    <button class="flex-1 pb-4 text-orange-600 border-b-2 border-orange-600 font-bold">Login</button>
+                    <button class="flex-1 pb-4 text-gray-400 font-bold hover:text-gray-600 transition-colors">Register</button>
+                </div>
+
+                <form action="#" class="space-y-6">
+                    <div>
+                        <label class="block mb-2 text-sm font-bold text-gray-700 dark:text-gray-300">Email Address</label>
+                        <input type="email" placeholder="email@example.com" class="w-full bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500 outline-none">
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <label class="text-sm font-bold text-gray-700 dark:text-gray-300">Password</label>
+                            <a href="#" class="text-xs text-orange-600 hover:underline">Forgot?</a>
+                        </div>
+                        <input type="password" placeholder="••••••••" class="w-full bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus:ring-2 focus:ring-orange-500 outline-none">
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <input type="checkbox" id="remember" class="accent-orange-600">
+                        <label for="remember" class="text-sm text-gray-600 dark:text-gray-400">Remember me</label>
+                    </div>
+                    <button class="w-full bg-orange-600 text-white font-bold py-4 rounded-xl hover:bg-orange-700 transition-all shadow-lg shadow-orange-600/20">Sign In</button>
+                    
+                    <div class="relative flex py-5 items-center">
+                        <div class="flex-grow border-t border-gray-100 dark:border-gray-700"></div>
+                        <span class="flex-shrink mx-4 text-gray-400 text-sm">Or continue with</span>
+                        <div class="flex-grow border-t border-gray-100 dark:border-gray-700"></div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="flex items-center justify-center gap-2 border border-gray-200 dark:border-gray-700 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors">
+                            <span>Google</span>
+                        </button>
+                        <button class="flex items-center justify-center gap-2 border border-gray-200 dark:border-gray-700 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors">
+                            <span>Apple</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-8 text-center text-gray-500 text-sm">
+        &copy; 2026 Gourmet Paradise Restaurant.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dish Detail | Gourmet Paradise</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <script src="./scripts/theme.js"></script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-orange-600 dark:text-orange-500">Gourmet Paradise</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Home</a>
+                <a href="menu.html" class="hover:text-orange-600 dark:hover:text-orange-400 font-medium">Menu</a>
+                <button onclick="toggleTheme()" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700 hover:ring-2 hover:ring-orange-500 transition-all">
+                    <svg class="w-5 h-5 dark:hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z"></path></svg>
+                    <svg class="w-5 h-5 hidden dark:block" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <a href="menu.html" class="inline-flex items-center text-orange-600 font-bold mb-8 hover:translate-x-[-4px] transition-transform">
+                ← Back to Menu
+            </a>
+
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Image Gallery -->
+                <div class="lg:w-1/2 space-y-6">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Prime Rib Eye" class="w-full h-[500px] object-cover rounded-3xl shadow-2xl">
+                    <div class="grid grid-cols-3 gap-4">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Detail" class="w-full h-32 object-cover rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd679?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Detail" class="w-full h-32 object-cover rounded-2xl">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Detail" class="w-full h-32 object-cover rounded-2xl">
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="lg:w-1/2">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Bestseller</span>
+                        <div class="flex text-yellow-400">★★★★★</div>
+                    </div>
+                    <h1 class="text-5xl font-extrabold mb-6">Prime Rib Eye Steak</h1>
+                    <p class="text-3xl font-bold text-orange-600 mb-8">$45.00</p>
+                    
+                    <p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">Our signature prime cut rib eye is aged for 28 days and grilled to your preference over a white oak fire. Served with roasted garlic, fresh rosemary sprigs, and our house-made red wine reduction.</p>
+                    
+                    <div class="space-y-6 mb-12">
+                        <div>
+                            <h3 class="font-bold mb-3 uppercase tracking-widest text-sm text-gray-500">Ingredients</h3>
+                            <p class="text-gray-600 dark:text-gray-400">Prime beef, sea salt, black pepper, roasted garlic, rosemary, red wine reduction, unsalted butter.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-3 uppercase tracking-widest text-sm text-gray-500">Dietary Info</h3>
+                            <div class="flex gap-4">
+                                <span class="bg-gray-100 dark:bg-gray-800 px-4 py-2 rounded-lg text-sm">Gluten Free</span>
+                                <span class="bg-gray-100 dark:bg-gray-800 px-4 py-2 rounded-lg text-sm">High Protein</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="flex border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden h-14">
+                            <button class="px-6 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">-</button>
+                            <input type="number" value="1" class="w-16 text-center bg-transparent font-bold outline-none border-none">
+                            <button class="px-6 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">+</button>
+                        </div>
+                        <button class="flex-1 bg-orange-600 text-white font-bold rounded-xl hover:bg-orange-700 transition-all shadow-lg shadow-orange-600/30">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 dark:bg-gray-800 py-12 border-t border-gray-100 dark:border-gray-700">
+        <div class="container mx-auto px-6 text-center text-gray-500 text-sm">
+            &copy; 2026 Gourmet Paradise Restaurant. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
